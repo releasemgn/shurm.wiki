@@ -2,8 +2,7 @@
 
 URM allows you to split your IT system into products and manage it with full or incremental releases spending optimal time for operations, equally from dev teams and release administration team. Adding your specific QA process on top of URM framework, you will be able to provide more or less control over workflow steps.
 
-![Principal Framework]
-(http://shurm.googlecode.com/svn/images/top.jpg)
+![Principal Framework](http://shurm.googlecode.com/svn/images/top.jpg)
 
 See:
   * [setup Quick Start]
